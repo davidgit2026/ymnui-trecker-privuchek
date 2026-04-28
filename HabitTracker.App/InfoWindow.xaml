@@ -1,0 +1,20 @@
+﻿<Window x:Class="HabitTracker.App.InfoWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:HabitTracker.App"
+        mc:Ignorable="d"
+        WindowStartupLocation="CenterScreen"
+        Title="InfoWindow" Height="450" Width="800">
+    <Grid>
+        <ListView x:Name="ListTasks" HorizontalAlignment="Center" Height="270" Width="600"/>
+        <ComboBox x:Name="FilterTasks" Width="35" Height="35" HorizontalAlignment="Right" Margin="0,0,0,0"/>
+        <StackPanel Margin="0 0 0 27" Orientation="Horizontal" VerticalAlignment="Bottom" HorizontalAlignment="Center">
+            <Button Width="200" Height="35" Content="задачу добавим" Click="Button_Click" FontSize="20"/>
+            <Button Width="200" Height="35" Content="отредачим" Click="Button_Click_2" FontSize="20"/>
+            <Button Width="200" Height="35" Content="удаляем" Click="Button_Click_1" FontSize="20"/>
+        </StackPanel>
+        <ProgressBar VerticalAlignment="Bottom" Margin="0 0 0 5" Orientation="Horizontal" Width="350" Height="17"/>
+    </Grid>
+</Window>

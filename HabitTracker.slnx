@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HabitTracker.App/HabitTracker.App.csproj" />
+  <Project Path="HabitTracker.Core/HabitTracker.Core.csproj" />
+</Solution>
